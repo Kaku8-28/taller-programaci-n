@@ -19,11 +19,16 @@ public class Calculadora {
 
             if (op == '+') {
                 System.out.println("Resultado: " + (a + b));
-            } else if (op == '-') {
+            } else 
+
+            if (op == '-') 
+            {
                 System.out.println("Resultado: " + (a - b));
-            } else if (op == '*') {
+            } else 
+            if (op == '*') {
                 System.out.println("Resultado: " + (a * b));
-            } else if (op == '/') {
+            } else 
+            if (op == '/') {
                 if (b != 0) {
                     System.out.println("Resultado: " + (a / b));
                 } else {
@@ -33,7 +38,6 @@ public class Calculadora {
                 System.out.println("Operación inválida.");
             }
 
-            // Preguntar si desea continuar
             System.out.print("¿Desea realizar otra operación? (s/n): ");
             continuar = sc.next().charAt(0);
 
